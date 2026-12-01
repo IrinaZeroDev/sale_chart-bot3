@@ -1,3 +1,13 @@
+# Чат-бот отдела продаж с ИИ
+
+**Описание:** Бот отвечает на вопросы о продажах и строит отчёты на базе LLM; MVP доведён до рабочей версии.
+
+**Стек:** FastAPI, Node.js, GigaChat, ProxyAPI
+
+**Демо:** https://t.me/sale_chart_test_bot
+
+---
+
 # Sales Chat Bot
 
 Чат-бот отдела продаж на Python/FastAPI и Node.js с поддержкой GigaChat, ProxyAPI и Telegram. Согласованные по интервью сценарий и критерии приёмки описаны в [SPECIFICATION.md](SPECIFICATION.md).
